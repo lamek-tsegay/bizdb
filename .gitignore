@@ -1,0 +1,13 @@
+# build outputs
+bin/
+build/
+*.o
+*.dSYM
+
+# temp data
+data/_test_out.tsv
+
+# OS/editor noise
+.DS_Store
+.vscode/
+tools/
