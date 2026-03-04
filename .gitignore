@@ -10,4 +10,3 @@ data/_test_out.tsv
 # OS/editor noise
 .DS_Store
 .vscode/
-tools/
