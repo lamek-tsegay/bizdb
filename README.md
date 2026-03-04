@@ -1,14 +1,12 @@
 # BizDB (Customer Database)
 
 A tiny **command-line database** written in C that stores customer profiles in a **dynamically resizing hash table** (separate chaining).  
-It started as a CSE13S HW7 hash-table assignment and was upgraded into a portfolio-grade project with:
-
-- ✅ Dynamic resizing + load-factor tracking
-- ✅ TSV persistence (`load` / `save`)
-- ✅ Safer REPL input (supports quoted fields)
-- ✅ Search (`search name|food <substring>`)
-- ✅ “ML-ish” recommendations (`recommend <email> [k]`) using an **explainable similarity score**
-- ✅ Unit tests + sanitizers + Valgrind target
+-  Dynamic resizing + load-factor tracking
+-  TSV persistence (`load` / `save`)
+-  Safer REPL input (supports quoted fields)
+-  Search (`search name|food <substring>`)
+-  “ML-ish” recommendations (`recommend <email> [k]`) using an **explainable similarity score**
+-  Unit tests + sanitizers + Valgrind target
 
 ## Build
 
@@ -76,8 +74,6 @@ tests/          unit tests
 data/           sample TSV dataset
 tools/          helper scripts
 ```
-
-## Resume bullets (copy/paste)
 
 - Built a CLI customer database in C using a dynamically resizing hash table (separate chaining), achieving expected O(1) inserts/gets and tracking load factor + collision chains.
 - Implemented robust persistence (TSV import/export), interactive REPL commands, and substring search across fields for fast lookup and data exploration.
